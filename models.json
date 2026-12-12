@@ -4035,6 +4035,10 @@
           "high",
           "xhigh",
           "max"
+        ],
+        "modes": [
+          "ultra",
+          "persistent"
         ]
       },
       "supportedInputModalities": [
@@ -4044,7 +4048,10 @@
       ],
       "supportedOutputModalities": [
         "text"
-      ]
+      ],
+      "native_capabilities": {
+        "web_search": true
+      }
     },
     {
       "id": "gpt-6.2-astra",
@@ -4067,6 +4074,9 @@
           "high",
           "xhigh",
           "max"
+        ],
+        "modes": [
+          "ultra"
         ]
       },
       "supportedInputModalities": [
@@ -4102,6 +4112,9 @@
           "high",
           "xhigh",
           "max"
+        ],
+        "modes": [
+          "ultra"
         ]
       },
       "supportedInputModalities": [
@@ -4137,6 +4150,9 @@
           "high",
           "xhigh",
           "max"
+        ],
+        "modes": [
+          "ultra"
         ]
       },
       "supportedInputModalities": [
@@ -4172,6 +4188,9 @@
           "high",
           "xhigh",
           "max"
+        ],
+        "modes": [
+          "ultra"
         ]
       },
       "supportedInputModalities": [
@@ -4207,6 +4226,9 @@
           "high",
           "xhigh",
           "max"
+        ],
+        "modes": [
+          "ultra"
         ]
       },
       "supportedInputModalities": [
@@ -4242,6 +4264,9 @@
           "high",
           "xhigh",
           "max"
+        ],
+        "modes": [
+          "ultra"
         ]
       },
       "supportedInputModalities": [
@@ -4347,6 +4372,9 @@
           "high",
           "xhigh",
           "max"
+        ],
+        "modes": [
+          "ultra"
         ]
       },
       "supportedInputModalities": [
@@ -4381,6 +4409,9 @@
           "high",
           "xhigh",
           "max"
+        ],
+        "modes": [
+          "ultra"
         ]
       },
       "supportedInputModalities": [
@@ -4490,6 +4521,10 @@
           "high",
           "xhigh",
           "max"
+        ],
+        "modes": [
+          "ultra",
+          "persistent"
         ]
       },
       "supportedInputModalities": [
@@ -4499,7 +4534,10 @@
       ],
       "supportedOutputModalities": [
         "text"
-      ]
+      ],
+      "native_capabilities": {
+        "web_search": true
+      }
     },
     {
       "id": "gpt-6.2-astra",
@@ -4522,6 +4560,9 @@
           "high",
           "xhigh",
           "max"
+        ],
+        "modes": [
+          "ultra"
         ]
       },
       "supportedInputModalities": [
@@ -4557,6 +4598,9 @@
           "high",
           "xhigh",
           "max"
+        ],
+        "modes": [
+          "ultra"
         ]
       },
       "supportedInputModalities": [
@@ -4592,6 +4636,9 @@
           "high",
           "xhigh",
           "max"
+        ],
+        "modes": [
+          "ultra"
         ]
       },
       "supportedInputModalities": [
@@ -4627,6 +4674,9 @@
           "high",
           "xhigh",
           "max"
+        ],
+        "modes": [
+          "ultra"
         ]
       },
       "supportedInputModalities": [
@@ -4662,6 +4712,9 @@
           "high",
           "xhigh",
           "max"
+        ],
+        "modes": [
+          "ultra"
         ]
       },
       "supportedInputModalities": [
@@ -4697,6 +4750,9 @@
           "high",
           "xhigh",
           "max"
+        ],
+        "modes": [
+          "ultra"
         ]
       },
       "supportedInputModalities": [
@@ -4802,6 +4858,9 @@
           "high",
           "xhigh",
           "max"
+        ],
+        "modes": [
+          "ultra"
         ]
       },
       "supportedInputModalities": [
@@ -4836,6 +4895,9 @@
           "high",
           "xhigh",
           "max"
+        ],
+        "modes": [
+          "ultra"
         ]
       },
       "supportedInputModalities": [
@@ -4945,6 +5007,10 @@
           "high",
           "xhigh",
           "max"
+        ],
+        "modes": [
+          "ultra",
+          "persistent"
         ]
       },
       "supportedInputModalities": [
@@ -4954,7 +5020,10 @@
       ],
       "supportedOutputModalities": [
         "text"
-      ]
+      ],
+      "native_capabilities": {
+        "web_search": true
+      }
     },
     {
       "id": "gpt-6.2-astra",
@@ -4977,6 +5046,9 @@
           "high",
           "xhigh",
           "max"
+        ],
+        "modes": [
+          "ultra"
         ]
       },
       "supportedInputModalities": [
@@ -5012,6 +5084,9 @@
           "high",
           "xhigh",
           "max"
+        ],
+        "modes": [
+          "ultra"
         ]
       },
       "supportedInputModalities": [
@@ -5047,6 +5122,9 @@
           "high",
           "xhigh",
           "max"
+        ],
+        "modes": [
+          "ultra"
         ]
       },
       "supportedInputModalities": [
@@ -5082,6 +5160,9 @@
           "high",
           "xhigh",
           "max"
+        ],
+        "modes": [
+          "ultra"
         ]
       },
       "supportedInputModalities": [
@@ -5117,6 +5198,9 @@
           "high",
           "xhigh",
           "max"
+        ],
+        "modes": [
+          "ultra"
         ]
       },
       "supportedInputModalities": [
@@ -5152,6 +5236,9 @@
           "high",
           "xhigh",
           "max"
+        ],
+        "modes": [
+          "ultra"
         ]
       },
       "supportedInputModalities": [
@@ -5257,6 +5344,9 @@
           "high",
           "xhigh",
           "max"
+        ],
+        "modes": [
+          "ultra"
         ]
       },
       "supportedInputModalities": [
@@ -5291,6 +5381,9 @@
           "high",
           "xhigh",
           "max"
+        ],
+        "modes": [
+          "ultra"
         ]
       },
       "supportedInputModalities": [
