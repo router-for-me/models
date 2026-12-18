@@ -653,6 +653,33 @@
       }
     },
     {
+      "id": "gpt-6.3-astra",
+      "object": "model",
+      "owned_by": "copilot",
+      "type": "copilot",
+      "display_name": "GPT-6.3 Astra",
+      "context_length": 1050000,
+      "inputTokenLimit": 1050000,
+      "outputTokenLimit": 128000,
+      "max_completion_tokens": 128000,
+      "supportedInputModalities": [
+        "text",
+        "image"
+      ],
+      "supportedOutputModalities": [
+        "text"
+      ],
+      "thinking": {
+        "levels": [
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ]
+      }
+    },
+    {
       "id": "gpt-6.2-sol",
       "object": "model",
       "owned_by": "copilot",
