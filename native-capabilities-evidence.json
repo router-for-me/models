@@ -23,6 +23,18 @@
       "source": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/web-search-tool",
       "evidence": "Maintainer declaration: Anthropic-native Claude Haiku 5.5 supports the native web_search server tool. This applies only to the claude catalog section; Antigravity-hosted Claude models do not support web search.",
       "retrieval": "Maintainer declaration, 2026-10-13"
+    },
+    "claude-opus-5-6": {
+      "web_search": true,
+      "source": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/web-search-tool",
+      "evidence": "The official web-search page lists the exact model claude-opus-5-6 in featureMetadata.supportedModels (front matter of web-search-tool.md), and its request examples use claude-opus-5-6 with web_search_20260318 and web_search_20250305.",
+      "retrieval": "Direct fetch of https://platform.claude.com/docs/en/agents-and-tools/tool-use/web-search-tool.md on 2026-12-21; documentation evidence, not a live model invocation"
+    },
+    "claude-sonnet-5-6": {
+      "web_search": true,
+      "source": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/web-search-tool",
+      "evidence": "The official web-search page lists the exact model claude-sonnet-5-6 in featureMetadata.supportedModels (front matter of web-search-tool.md).",
+      "retrieval": "Direct fetch of https://platform.claude.com/docs/en/agents-and-tools/tool-use/web-search-tool.md on 2026-12-21; documentation evidence, not a live model invocation"
     }
   },
   "xai": {
