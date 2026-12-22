@@ -96,6 +96,31 @@
       }
     },
     {
+      "id": "claude-opus-5-6",
+      "object": "model",
+      "type": "devin",
+      "owned_by": "anthropic",
+      "display_name": "Claude Opus 5.6",
+      "context_length": 1000000,
+      "max_completion_tokens": 64000,
+      "supportedInputModalities": [
+        "text",
+        "image"
+      ],
+      "supportedOutputModalities": [
+        "text"
+      ],
+      "thinking": {
+        "levels": [
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ]
+      }
+    },
+    {
       "id": "claude-opus-5-5",
       "object": "model",
       "type": "devin",
@@ -312,6 +337,31 @@
         "levels": [
           "low",
           "high",
+          "max"
+        ]
+      }
+    },
+    {
+      "id": "claude-sonnet-5-6",
+      "object": "model",
+      "type": "devin",
+      "owned_by": "anthropic",
+      "display_name": "Claude Sonnet 5.6",
+      "context_length": 1000000,
+      "max_completion_tokens": 64000,
+      "supportedInputModalities": [
+        "text",
+        "image"
+      ],
+      "supportedOutputModalities": [
+        "text"
+      ],
+      "thinking": {
+        "levels": [
+          "low",
+          "medium",
+          "high",
+          "xhigh",
           "max"
         ]
       }
@@ -674,6 +724,31 @@
       ],
       "thinking": {
         "levels": [
+          "low",
+          "medium",
+          "high",
+          "xhigh"
+        ]
+      }
+    },
+    {
+      "id": "gemini-helium",
+      "object": "model",
+      "type": "devin",
+      "owned_by": "google",
+      "display_name": "Gemini Helium",
+      "context_length": 1048576,
+      "max_completion_tokens": 64000,
+      "supportedInputModalities": [
+        "text",
+        "image"
+      ],
+      "supportedOutputModalities": [
+        "text"
+      ],
+      "thinking": {
+        "levels": [
+          "minimal",
           "low",
           "medium",
           "high",
@@ -1090,7 +1165,31 @@
       "object": "model",
       "type": "devin",
       "owned_by": "deepseek",
-      "display_name": "DeepSeek V4.1 Flash",
+      "display_name": "DeepSeek V4.1 Flash 1017",
+      "context_length": 1048576,
+      "max_completion_tokens": 64000,
+      "supportedInputModalities": [
+        "text",
+        "image"
+      ],
+      "supportedOutputModalities": [
+        "text"
+      ],
+      "thinking": {
+        "levels": [
+          "none",
+          "low",
+          "high",
+          "max"
+        ]
+      }
+    },
+    {
+      "id": "deepseek-v4-1-flash-1214",
+      "object": "model",
+      "type": "devin",
+      "owned_by": "deepseek",
+      "display_name": "DeepSeek V4.1 Flash 1214",
       "context_length": 1048576,
       "max_completion_tokens": 64000,
       "supportedInputModalities": [
