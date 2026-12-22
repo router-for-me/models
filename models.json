@@ -5898,6 +5898,33 @@
       "supportedOutputModalities": [
         "text"
       ]
+    },
+    {
+      "id": "kimi-k3.2-flash",
+      "object": "model",
+      "created": 1797897600,
+      "owned_by": "moonshot",
+      "type": "kimi",
+      "display_name": "Kimi K3.2 Flash",
+      "description": "Kimi K3.2 Flash - Moonshot AI's fast, cost-efficient multimodal reasoning model with 1M context window",
+      "context_length": 1048576,
+      "max_completion_tokens": 65536,
+      "thinking": {
+        "zero_allowed": false,
+        "levels": [
+          "low",
+          "high",
+          "max"
+        ]
+      },
+      "supportedInputModalities": [
+        "text",
+        "image",
+        "video"
+      ],
+      "supportedOutputModalities": [
+        "text"
+      ]
     }
   ],
   "antigravity": [
