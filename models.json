@@ -2945,6 +2945,35 @@
       }
     },
     {
+      "id": "gemini-helium",
+      "object": "model",
+      "owned_by": "google",
+      "type": "gemini",
+      "display_name": "Gemini Helium",
+      "name": "gemini-helium",
+      "description": "Gemini Helium",
+      "context_length": 1048576,
+      "max_completion_tokens": 1048576,
+      "thinking": {
+        "levels": [
+          "minimal",
+          "low",
+          "medium",
+          "high",
+          "xhigh"
+        ]
+      },
+      "supportedInputModalities": [
+        "text",
+        "image",
+        "audio",
+        "video"
+      ],
+      "supportedOutputModalities": [
+        "text"
+      ]
+    },
+    {
       "id": "gemini-omni-1.2-flash",
       "object": "model",
       "owned_by": "google",
